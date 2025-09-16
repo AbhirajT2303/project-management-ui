@@ -2,7 +2,7 @@ import axios from "axios";
 import { createUrl } from "../utils";
 
 const headers = {
-  "X-Tenant-ID": "12684f9c-5b94-4371-a2e0-f78e8cf49b3a",
+  "X-Tenant-ID": "315b3fed-fc34-4a22-944b-88f49358010b",
 };
 
 export async function getAllTasksPaginated(
